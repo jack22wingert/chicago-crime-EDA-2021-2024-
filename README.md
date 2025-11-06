@@ -9,7 +9,7 @@ The primary goal of this analysis is to understand temporal and spatial patterns
 ## Dataset
 - **Source:** [City of Chicago Data Portal](https://data.cityofchicago.org/)  
 - **Rows:** 970,000+ crime reports  
-- **Columns:** Includes `Date`, `Primary Type`, `Description`, `Location Description`, `District`, and more.  
+- **Columns:** Includes `Date`, `Specific Crime`, `Location Description`, `Neighborhood`, `District`, and more.  
 - **Notes:** Data cleaned and categorized into broad crime categories (Violent, Property, Drug/Weapon, etc.) for analysis.
 
 ## Tools & Libraries
