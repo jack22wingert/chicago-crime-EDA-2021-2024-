@@ -30,8 +30,3 @@ The primary goal of this analysis is to understand temporal and spatial patterns
 - Time-series plots of crime trends  
 - Heatmaps of crime hotspots by location  
 - Interactive Plotly dashboard with filters for specific crime types and locations  
-
-## How to Run
-1. Clone the repository:  
-```bash
-git clone https://github.com/YOUR_USERNAME/Chicago-Crime-EDA.git
